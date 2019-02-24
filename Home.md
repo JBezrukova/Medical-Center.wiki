@@ -12,7 +12,7 @@
 6. [Сервисный слой](https://github.com/JBezrukova/Medical-Center/wiki/Сервисный-слой)
 7. [Слой представления](https://github.com/JBezrukova/Medical-Center/wiki/Слой-представления)
 8. [Интеграция](https://github.com/JBezrukova/Medical-Center/wiki/Интеграция)
-9. Тестирование
+9. [Тестирование](https://github.com/JBezrukova/Medical-Center/wiki/Тестирование)
 10. Выводы
 
 
