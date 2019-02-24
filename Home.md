@@ -8,7 +8,7 @@
 2. [Варианты использования](https://github.com/JBezrukova/Medical-Center/wiki/Варианты-использования)
 3. [Моделирование](https://github.com/JBezrukova/Medical-Center/wiki/Моделирование)
 4. [Слой бизнес-логики](https://github.com/JBezrukova/Medical-Center/wiki/Слой-бизнес-логики)
-5. Слой источников данных
+5. [Слой источников данных](https://github.com/JBezrukova/Medical-Center/wiki/Слой-источников-данных)
 6. Сервисный слой
 7. Слой представления
 8. Интеграция
