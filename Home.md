@@ -13,7 +13,7 @@
 7. [Слой представления](https://github.com/JBezrukova/Medical-Center/wiki/Слой-представления)
 8. [Интеграция](https://github.com/JBezrukova/Medical-Center/wiki/Интеграция)
 9. [Тестирование](https://github.com/JBezrukova/Medical-Center/wiki/Тестирование)
-10. Выводы
+10. [Выводы](https://github.com/JBezrukova/Medical-Center/wiki/Выводы)
 
 
 
