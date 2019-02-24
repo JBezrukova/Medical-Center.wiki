@@ -6,7 +6,7 @@
 # Оглавление
 1. [Постановка задачи](https://github.com/JBezrukova/Medical-Center/wiki/Постановка-задачи)
 2. [Варианты использования](https://github.com/JBezrukova/Medical-Center/wiki/Варианты-использования)
-3. Моделирование
+3. [Моделирование](https://github.com/JBezrukova/Medical-Center/wiki/Моделирование)
 4. Слой бизнес-логики
 5. Слой источников данных
 6. Сервисный слой
