@@ -9,11 +9,10 @@
 3. [Моделирование](https://github.com/JBezrukova/Medical-Center/wiki/Моделирование)
 4. [Слой бизнес-логики](https://github.com/JBezrukova/Medical-Center/wiki/Слой-бизнес-логики)
 5. [Слой источников данных](https://github.com/JBezrukova/Medical-Center/wiki/Слой-источников-данных)
-6. [Сервисный слой](https://github.com/JBezrukova/Medical-Center/wiki/Сервисный-слой)
+6. [Сервисный слой и интеграция](https://github.com/JBezrukova/Medical-Center/wiki/Сервисный-слой)
 7. [Слой представления](https://github.com/JBezrukova/Medical-Center/wiki/Слой-представления)
-8. [Интеграция](https://github.com/JBezrukova/Medical-Center/wiki/Интеграция)
-9. [Тестирование](https://github.com/JBezrukova/Medical-Center/wiki/Тестирование)
-10. [Выводы](https://github.com/JBezrukova/Medical-Center/wiki/Выводы)
+8. [Тестирование](https://github.com/JBezrukova/Medical-Center/wiki/Тестирование)
+9. [Выводы](https://github.com/JBezrukova/Medical-Center/wiki/Выводы)
 
 
 
